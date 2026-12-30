@@ -1,0 +1,23 @@
+# ---------------------------------------------------
+# Project : first_example
+# ---------------------------------------------------
+# File    : de10_lite_top.qip
+# Author  : michael.pichler@fhnw.ch
+# Company : ISE / FHNW
+# Copyright(C) FHNW
+# ---------------------------------------------------
+# Description : Quartus IP-File
+#               List of all source files
+# ---------------------------------------------------
+
+# VHDL Source
+# ---------------------------------------------------
+set_global_assignment -name SEARCH_PATH ../../2_vhdl
+set_global_assignment -name VHDL_FILE first_example_pkg.vhd
+set_global_assignment -name VHDL_FILE first_example.vhd
+
+set_global_assignment -name VHDL_FILE de10_lite_top.vhd
+
+# Timing Constraints
+# ---------------------------------------------------
+set_global_assignment -name SDC_FILE  de10_lite_top.sdc
