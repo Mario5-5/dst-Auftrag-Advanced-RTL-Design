@@ -2,6 +2,10 @@
 
 ## Einleitung
 
+
+TODO: vorerst fixe Messdauer von 1s, damit Division wegfällt.
+Evtl. falls noch Zeit bleibt einstellbar machen.
+
 ## Zusammenfassung
 
 ## Design Flow
