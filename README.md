@@ -22,3 +22,8 @@ place and route
 ## Schlussfolgerungen & Erkenntnisse
 
 ## User-Manual
+
+### Testen
+Clock out: PIN_AB6
+
+Clock in: PIN_AB5
