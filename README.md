@@ -6,6 +6,8 @@
 TODO: vorerst fixe Messdauer von 1s, damit Division wegfällt.
 Evtl. falls noch Zeit bleibt einstellbar machen.
 
+TODO: reinnehmen: Umwandlung Double Dabble geht ca. 20 Taktzyklen -> Messdauer darf deswegen nicht zu niedrig gewählt werden
+
 ## Zusammenfassung
 
 ## Design Flow
