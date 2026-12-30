@@ -1,0 +1,31 @@
+# Quartus-Build-Ausgaben
+frequenzmessung/**/db/
+frequenzmessung/**/incremental_db/
+frequenzmessung/**/hc_output/
+frequenzmessung/**/.qsys_edit/
+frequenzmessung/**/*.rpt
+frequenzmessung/**/*.summary
+frequenzmessung/**/*.done
+frequenzmessung/**/*.jdi
+frequenzmessung/**/*.pin
+frequenzmessung/**/*.sld
+frequenzmessung/**/*.qws
+frequenzmessung/**/*.smsg
+frequenzmessung/**/*.eqn
+frequenzmessung/**/*.htm
+frequenzmessung/**/*.bak
+frequenzmessung/**/c5_pin_model_dump.txt
+
+# nicht benötigte Dateien
+frequenzmessung/**/*_assignment_defaults.qdf
+frequenzmessung/settings.sh
+
+# Simulation
+frequenzmessung/**/simulation/
+frequenzmessung/**/work/
+frequenzmessung/**/transcript
+frequenzmessung/**/*.wlf
+
+# Ausgabe-Ordner: nur die .sof behalten
+frequenzmessung/**/output_files/*
+!frequenzmessung/**/output_files/*.sof
